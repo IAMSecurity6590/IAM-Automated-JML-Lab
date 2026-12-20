@@ -1,0 +1,1 @@
+{"realm":"Corp-Identity","keycloakVersion":"26.6.0","clientId":"jml-automation-service","clientAuthentication":true,"serviceAccountsEnabled":true,"assignedServiceAccountRoles":["realm-admin","manage-users"],"clientScopes":["kc-admin-api"],"audienceMapper":"realm-management"}
