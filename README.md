@@ -4,7 +4,7 @@
 End-to-end automated Identity and Access Management (IAM) Joiner-Mover-Leaver (JML) lifecycle workflow using Windows PowerShell and the Keycloak 26.6.0 Admin REST API.
 
 ## Architecture
-![Jml-architecture-diagram.drawio]Jml-architecture-diagram.drawio.png)
+![Jml-architecture-diagram.drawio](Jml-architecture-diagram.drawio.png)
 
 ## Lab Implementation Phases
 - Phase 1: Service Account & API Authorization Setup (jml-automation-service, realm-admin, manage-users, realm-management audience mapper, kc-admin-api scope)
